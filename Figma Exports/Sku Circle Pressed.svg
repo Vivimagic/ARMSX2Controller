@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="136" fill="none" viewBox="0 0 136 136">
+  <g class="Sku Circle Pressed">
+    <g class="Background shape">
+      <g filter="url(#a)">
+        <path fill="#1D1D1D" d="M68 96c-15.464 0-28-12.536-28-28s12.536-28 28-28 28 12.536 28 28-12.536 28-28 28Z"/>
+      </g>
+      <path stroke="#000" d="M68 40.5c15.188 0 27.5 12.312 27.5 27.5S83.188 95.5 68 95.5 40.5 83.188 40.5 68 52.812 40.5 68 40.5Z"/>
+    </g>
+    <circle cx="68.5" cy="68.5" r="17.5" stroke="#993A3A" stroke-width="3" class="Ellipse 17"/>
+  </g>
+  <defs>
+    <filter id="a" width="57" height="63.7" x="39" y="36.3" class="a" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset dx="-1" dy="-4"/>
+      <feGaussianBlur stdDeviation="1.85"/>
+      <feComposite in2="hardAlpha" k2="-1" k3="1" operator="arithmetic"/>
+      <feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.4 0"/>
+      <feBlend in2="shape" result="effect1_innerShadow_55_3"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset dy="4"/>
+      <feGaussianBlur stdDeviation="2"/>
+      <feComposite in2="hardAlpha" k2="-1" k3="1" operator="arithmetic"/>
+      <feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.4 0"/>
+      <feBlend in2="effect1_innerShadow_55_3" result="effect2_innerShadow_55_3"/>
+    </filter>
+  </defs>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="145" height="116" fill="none" viewBox="0 0 145 116">
+  <g class="R1 Shoulder Button Up">
+    <rect width="62" height="33" x="41.5" y="41.5" stroke="#000" stroke-width="3" class="Outline" rx="6.5"/>
+    <g class="Rectangle 178" filter="url(#a)">
+      <rect width="59" height="28" x="43" y="46" fill="#33353A" rx="5"/>
+      <rect width="59" height="28" x="43" y="46" fill="url(#b)" fill-opacity=".16" rx="5"/>
+      <rect width="59" height="28" x="43" y="46" fill="url(#c)" fill-opacity=".7" rx="5" style="mix-blend-mode:overlay"/>
+    </g>
+    <g class="R1" filter="url(#d)">
+      <path fill="#000" d="M72.62 66h-2.496l-1.296-3.36c-.32-.848-.544-1.28-1.584-1.28h-.736V66h-2.24V54.832h3.504c3.616 0 4.176 1.52 4.176 3.024 0 1.312-.88 2.4-2.304 2.592v.032c.48.032.896.448 1.232 1.264L72.62 66Zm-6.112-6.4h.864c1.92 0 2.24-.816 2.24-1.552 0-.576-.176-1.456-2.144-1.456h-.96V59.6Zm12.95 6.4h-2.24v-8.624l-1.889 1.536-1.12-1.456 3.264-2.624h1.984V66Z"/>
+    </g>
+  </g>
+  <defs>
+    <linearGradient id="b" x1="73" x2="72.849" y1="47.098" y2="81.413" class="b" gradientUnits="userSpaceOnUse">
+      <stop/>
+      <stop offset="1" stop-color="#666"/>
+    </linearGradient>
+    <linearGradient id="c" x1="43" x2="101.99" y1="60.137" y2="59.227" class="c" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#33353A"/>
+      <stop offset=".505" stop-color="#666"/>
+      <stop offset="1" stop-color="#33353A"/>
+    </linearGradient>
+    <filter id="a" width="59" height="31" x="43" y="43" class="a" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset dy="-3"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0.078846 0 0 0 0 0.078846 0 0 0 0 0.078846 0 0 0 1 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow_55_3"/>
+      <feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feTurbulence baseFrequency="1.25 1.25" numOctaves="3" result="noise" seed="8778" stitchTiles="stitch" type="fractalNoise"/>
+      <feColorMatrix in="noise" result="alphaNoise" type="luminanceToAlpha"/>
+      <feComponentTransfer in="alphaNoise" result="coloredNoise1">
+        <feFuncA tableValues="0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0" type="discrete"/>
+      </feComponentTransfer>
+      <feComposite in="coloredNoise1" in2="shape" operator="in" result="noise1Clipped"/>
+      <feComponentTransfer in="alphaNoise" result="coloredNoise2">
+        <feFuncA tableValues="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0" type="discrete"/>
+      </feComponentTransfer>
+      <feComposite in="coloredNoise2" in2="shape" operator="in" result="noise2Clipped"/>
+      <feFlood flood-color="rgba(0, 0, 0, 0.25)" result="color1Flood"/>
+      <feComposite in="color1Flood" in2="noise1Clipped" operator="in" result="color1"/>
+      <feFlood flood-color="rgba(255, 255, 255, 0.25)" result="color2Flood"/>
+      <feComposite in="color2Flood" in2="noise2Clipped" operator="in" result="color2"/>
+      <feMerge result="effect2_noise_55_3">
+        <feMergeNode in="shape"/>
+        <feMergeNode in="color1"/>
+        <feMergeNode in="color2"/>
+      </feMerge>
+      <feBlend in="effect2_noise_55_3" in2="effect1_dropShadow_55_3" result="effect2_noise_55_3"/>
+    </filter>
+    <filter id="d" width="15.189" height="15.168" x="64.268" y="54.832" class="d" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset dy="4"/>
+      <feGaussianBlur stdDeviation="2"/>
+      <feComposite in2="hardAlpha" k2="-1" k3="1" operator="arithmetic"/>
+      <feColorMatrix values="0 0 0 0 0.448077 0 0 0 0 0.448077 0 0 0 0 0.448077 0 0 0 0.2 0"/>
+      <feBlend in2="shape" result="effect1_innerShadow_55_3"/>
+    </filter>
+  </defs>
+</svg>

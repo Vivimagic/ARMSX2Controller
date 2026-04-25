@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="57" height="57" fill="none" viewBox="0 0 57 57">
+  <g class="Sku Circle" filter="url(#a)">
+    <rect width="56.333" height="56.333" fill="#292929" rx="28.167"/>
+    <rect width="55.328" height="55.328" x=".503" y=".503" stroke="#000" stroke-width="1.006" rx="27.664" style="mix-blend-mode:hard-light"/>
+    <circle cx="28.67" cy="28.67" r="18.61" stroke="#D65C5C" stroke-width="3.018" class="Ellipse 17"/>
+  </g>
+  <defs>
+    <filter id="a" width="56.333" height="64.381" x="0" y="-8.048" class="a" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset dy="-8.048"/>
+      <feGaussianBlur stdDeviation="4.024"/>
+      <feComposite in2="hardAlpha" k2="-1" k3="1" operator="arithmetic"/>
+      <feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.4 0"/>
+      <feBlend in2="shape" result="effect1_innerShadow_444_45"/>
+    </filter>
+  </defs>
+</svg>
